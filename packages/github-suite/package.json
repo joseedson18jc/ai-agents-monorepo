@@ -1,0 +1,21 @@
+{
+  "name": "@agents/github-suite",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "github-suite": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "review": "node src/index.js review",
+    "triage": "node src/index.js triage",
+    "standards": "node src/index.js standards",
+    "summary": "node src/index.js summary"
+  },
+  "dependencies": {
+    "@agents/shared": "*",
+    "@octokit/rest": "^21.1.0",
+    "commander": "^12.1.0",
+    "zod": "^3.24.0"
+  }
+}

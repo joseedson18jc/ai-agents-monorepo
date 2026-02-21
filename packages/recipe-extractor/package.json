@@ -1,0 +1,17 @@
+{
+  "name": "@agents/recipe-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "recipe": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@agents/shared": "*",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0"
+  }
+}

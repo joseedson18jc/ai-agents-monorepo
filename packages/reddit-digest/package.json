@@ -1,0 +1,20 @@
+{
+  "name": "@agents/reddit-digest",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "reddit-digest": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "digest": "node src/index.js digest",
+    "schedule": "node src/index.js schedule"
+  },
+  "dependencies": {
+    "@agents/shared": "*",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "node-cron": "^3.0.0"
+  }
+}

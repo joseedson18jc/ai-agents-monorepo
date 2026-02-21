@@ -1,0 +1,19 @@
+{
+  "name": "@agents/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./ai": "./src/ai.js",
+    "./db": "./src/db.js",
+    "./config": "./src/config.js",
+    "./logger": "./src/logger.js",
+    "./utils": "./src/utils.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "better-sqlite3": "^12.6.0",
+    "dotenv": "^17.0.0",
+    "winston": "^3.19.0",
+    "zod": "^3.24.0"
+  }
+}
