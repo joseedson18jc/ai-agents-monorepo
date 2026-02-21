@@ -1,0 +1,17 @@
+{
+  "name": "@agents/security-scanner",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "osint": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@agents/shared": "*",
+    "axios": "^1.7.0",
+    "commander": "^12.1.0",
+    "zod": "^3.24.0"
+  }
+}
